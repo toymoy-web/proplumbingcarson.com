@@ -22,65 +22,65 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Nunito+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://proplumbingcarson.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://proplumbingcarson.com/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Hard Water Effects",
-          "item": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/"
-        }
-      ]
-    },
-    {
-      "@type": "Article",
-      "@id": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/#article",
-      "headline": "Hard Water in Carson, CA: Pipes and Appliance Effects",
-      "author": {
-        "@type": "Organization",
-        "name": "Carson Pro Plumbing"
-      },
-      "publisher": {
-        "@id": "https://proplumbingcarson.com/#business"
-      },
-      "url": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/",
-      "datePublished": "2026-09-19",
-      "image": "https://proplumbingcarson.com/assets/img/photos/hard-water-buildup-faucet.webp",
-      "dateModified": "2026-10-12",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How hard is the water in Carson?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cal Water's 2024 water quality report for the Dominguez system, which serves most of Carson, lists total hardness of 48 to 300 ppm for groundwater from 2022 to 2024, averaging 126 ppm, and 68 to 305 ppm across the five treatment plants supplying imported water in 2024. Your tap depends on the source blend that day, so a home test or lab test is the way to confirm your own number."
-          }
-        }
-      ]
-    }
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+ {
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+ {
+ "@type": "ListItem",
+ "position": 1,
+ "name": "Home",
+ "item": "https://proplumbingcarson.com/"
+ },
+ {
+ "@type": "ListItem",
+ "position": 2,
+ "name": "Blog",
+ "item": "https://proplumbingcarson.com/blog/"
+ },
+ {
+ "@type": "ListItem",
+ "position": 3,
+ "name": "Hard Water Effects",
+ "item": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/"
+ }
+ ]
+ },
+ {
+ "@type": "Article",
+ "@id": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/#article",
+ "headline": "Hard Water in Carson, CA: Pipes and Appliance Effects",
+ "author": {
+ "@type": "Organization",
+ "name": "Carson Pro Plumbing"
+ },
+ "publisher": {
+ "@id": "https://proplumbingcarson.com/#business"
+ },
+ "url": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/",
+ "datePublished": "2026-09-19",
+ "image": "https://proplumbingcarson.com/assets/img/photos/hard-water-buildup-faucet.webp",
+ "dateModified": "2026-10-12",
+ "mainEntityOfPage": {
+ "@type": "WebPage",
+ "@id": "https://proplumbingcarson.com/blog/hard-water-carson-pipes-appliances/"
+ }
+ },
+ {
+ "@type": "FAQPage",
+ "mainEntity": [
+ {
+ "@type": "Question",
+ "name": "How hard is the water in Carson?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "Cal Water's 2024 water quality report for the Dominguez system, which serves most of Carson, lists total hardness of 48 to 300 ppm for groundwater from 2022 to 2024, averaging 126 ppm, and 68 to 305 ppm across the five treatment plants supplying imported water in 2024. Your tap depends on the source blend that day, so a home test or lab test is the way to confirm your own number."
+ }
+ }
+ ]
+ }
+ ]
 }
 </script>
 </head>
@@ -321,24 +321,24 @@
 </div>
 </div>
 <div class="fbottom">
-<p>©  Carson Pro Plumbing. All rights reserved. Licensed under California CSLB C-36 plumbing contracting standards. Statements about services on this site are general in nature; actual pricing is confirmed on-site before work begins.</p>
+<p>© Carson Pro Plumbing. All rights reserved. Licensed under California CSLB C-36 plumbing contracting standards. Statements about services on this site are general in nature; actual pricing is confirmed on-site before work begins.</p>
 </div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Emergency Plumber in Carson, CA may receive compensation for calls and referrals connected through this website.</p></div>
 </footer>
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
 function toggleFaq(btn){
-  var item = btn.closest('.faqitem');
-  var ans = item.querySelector('.faqa');
-  var open = item.classList.contains('open');
-  document.querySelectorAll('.faqitem.open').forEach(function(el){
-    el.classList.remove('open');
-    el.querySelector('.faqa').style.maxHeight = null;
-  });
-  if(!open){
-    item.classList.add('open');
-    ans.style.maxHeight = ans.scrollHeight + 'px';
-  }
+ var item = btn.closest('.faqitem');
+ var ans = item.querySelector('.faqa');
+ var open = item.classList.contains('open');
+ document.querySelectorAll('.faqitem.open').forEach(function(el){
+ el.classList.remove('open');
+ el.querySelector('.faqa').style.maxHeight = null;
+ });
+ if(!open){
+ item.classList.add('open');
+ ans.style.maxHeight = ans.scrollHeight + 'px';
+ }
 }
 </script>
 </body>
