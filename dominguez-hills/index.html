@@ -14,7 +14,7 @@
 <link href="/assets/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#C21A6B" name="theme-color"/>
 <link as="style" href="/main.css" rel="preload"/>
 <link href="/main.css" rel="stylesheet"/>
@@ -99,6 +99,16 @@
   ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -141,13 +151,13 @@
 <li><a href="/contact/">Contact</a></li>
 </ul>
 <a class="btn berry navcall" href="tel:+13104247510">📞 (310) 424-7510</a>
-<button aria-label="Open menu" class="hamburger" onclick="document.getElementById('mmenu').classList.add('open');document.documentElement.style.overflow='hidden'">☰</button>
+<button aria-label="Open menu" class="hamburger" onclick="document.getElementById('mmenu').classList.add('open');document.documentElement.style.overflow='hidden'" data-b10-menu aria-controls="mmenu">☰</button>
 </div>
 </nav>
 <div class="mobilemenu" id="mmenu">
 <div class="mtop">
 <span class="logo"><img alt="Carson Pro Plumbing" class="logo-img" height="100" src="/assets/img/logo-header.png" width="320"/></span>
-<button aria-label="Close menu" class="mclose" onclick="document.getElementById('mmenu').classList.remove('open');document.documentElement.style.overflow=''">✕</button>
+<button aria-label="Close menu" class="mclose" onclick="document.getElementById('mmenu').classList.remove('open');document.documentElement.style.overflow=''" data-b10-close>✕</button>
 </div>
 <ul>
 <li><a href="/">Home</a></li>
@@ -211,6 +221,8 @@
 <h2>Where Dominguez Hills Is and Where the Name Comes From</h2>
 <p>The name comes from Dominguez Hill, where oil derricks stood by 1941, and from the Dominguez family, who received the Rancho San Pedro land grant in 1784 that Carson grew out of. California State University, Dominguez Hills was established in the early 1960s, and the campus gives the area its modern identity. The Dignity Health Sports Park, home of the LA Galaxy, is nearby at 18400 Avalon Boulevard.</p><p>Carson almost had a different name. Residents petitioned the county in June 1960 to incorporate a city called Dominguez. The county approved incorporation in 1967, and voters made it official in February 1968 as the city of Carson. Dominguez Hills is therefore a neighborhood and campus area inside Carson, not a separate city.</p><p>Housing in the area includes Dominguez Hills Village, which its association attorneys describe as a private, gated community of single-family homes with a clubhouse, pool and tennis courts. Listing sites say the homes were built between 1999 and 2003 and count fewer than 200 units. Different sites place it in ZIP 90745 or 90746, so use the ZIP printed on your own bill.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+13104247510">Call (310) 424-7510</a></section>
 <div class="blk soft" id="services">
 <span class="kick">What We Fix in Dominguez Hills</span>
 <h2>Plumbing Services Near the Campus and Dominguez Hills Village</h2>

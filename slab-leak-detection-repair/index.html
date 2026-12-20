@@ -17,7 +17,7 @@
 <link href="/assets/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#C21A6B" name="theme-color"/>
 <link as="image" fetchpriority="high" href="/assets/img/photos/slab-leak-detection-repair-hero.webp" rel="preload"/>
 <link as="style" href="/main.css" rel="preload"/>
@@ -134,6 +134,19 @@
   ]
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;background:#244359;color:#fff;border:2px solid #fff;border-radius:.42rem;text-decoration:none;font-weight:750;line-height:1.2}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -176,13 +189,13 @@
 <li><a href="/contact/">Contact</a></li>
 </ul>
 <a class="btn berry navcall" href="tel:+13104247510">📞 (310) 424-7510</a>
-<button aria-label="Open menu" class="hamburger" onclick="document.getElementById('mmenu').classList.add('open');document.documentElement.style.overflow='hidden'">☰</button>
+<button aria-label="Open menu" class="hamburger" onclick="document.getElementById('mmenu').classList.add('open');document.documentElement.style.overflow='hidden'" data-b10-menu aria-controls="mmenu">☰</button>
 </div>
 </nav>
 <div class="mobilemenu" id="mmenu">
 <div class="mtop">
 <span class="logo"><img alt="Carson Pro Plumbing" class="logo-img" height="100" src="/assets/img/logo-header.png" width="320"/></span>
-<button aria-label="Close menu" class="mclose" onclick="document.getElementById('mmenu').classList.remove('open');document.documentElement.style.overflow=''">✕</button>
+<button aria-label="Close menu" class="mclose" onclick="document.getElementById('mmenu').classList.remove('open');document.documentElement.style.overflow=''" data-b10-close>✕</button>
 </div>
 <ul>
 <li><a href="/">Home</a></li>
@@ -222,7 +235,8 @@
 <div class="wrap">
 <div>
 <p class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Slab Leak Repair</p>
-<h1>Emergency Slab Leak Detection &amp; Repair in Carson, CA</h1>
+<h1>Emergency Slab Leak Detection &amp; Repair in Carson, CA</h1><div class="service-hero-early-call"><a href="tel:+13104247510">Call (310) 424-7510</a></div>
+<p class="service-hero-intake">When you call, tell us where you first noticed a warm floor, damp spot or other sign of a leak.</p>
 <p>A leak under your home's concrete slab won't fix itself and can undermine the foundation if left too long. We locate it precisely and explain your repair options clearly.</p>
 <div class="chips">
 <span class="chip">24/7 Dispatch</span>
@@ -249,6 +263,8 @@
 <article>
 <div class="blk localbody">
 <span class="kick">Not Sure What's Wrong?</span>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+13104247510">Call (310) 424-7510</a></section>
 <h2>Warm Floor Spot or Rising Water Bill? It May Be a Slab Leak</h2>
 <p>A slab leak happens when a water line running underneath a home's concrete foundation develops a leak, usually from corrosion, ground shifting, or an original installation defect. Because the pipe is encased in concrete, the leak often isn't visible directly, showing up instead as a warm patch on the floor (if it's the hot water line), a sound of running water when nothing's on, or a steady rise in the water bill.</p><p>Left unaddressed, a slab leak can erode the soil beneath the foundation over time and, in some cases, contribute to cracking in the slab itself. It's a problem worth addressing promptly once suspected, not something to monitor and wait on.</p>
 </div>
@@ -430,7 +446,7 @@
 <ul class="sidelist">
 <li>Clear pricing before work starts</li>
 
-<li>Same-day appointments available</li>
+<li>Ask dispatch about availability</li>
 <li>Serving Carson and the South Bay</li>
 </ul>
 <a class="sidelink" href="/leak-detection/">Leak detection →</a>
